@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(252, 246, 239);
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    margin: 0 200px;
+}
+.logo img{
+    width: 150px;
+}
+.link a{
+  text-decoration: none;
+  color: black;
+  margin: 20px;
+
+}
+.link button {
+    border-radius: 25px;
+    padding: 16px;
+    color: white;
+    background-color: black;
+    border: none;
+}
+.horizontal-line{
+    width: 100%;
+    height: 0.1px;
+    background-color: black;
+}
+.main-heading h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 75px;
+    margin-left: 170px;
+    font-size: 7rem;
+    font-weight: 500;
+}
+.hero-section{
+    display: flex;justify-content: space-between;
+}
+
+
+ .main-image img{
+   width: 400px;
+}
+.summary-with-button{
+    margin-top: -170px;
+    margin-left: 170px;
+}
+.summary-with-button h3 {
+    font-weight: 500;
+    font-size: 21px;
+}
+.summary-with-button button {
+    background-color: black;
+    color: white;
+    border-radius: 25px;
+    border: none;
+    padding: 12px;
+    width: 10rem;
+    font-size: 16px;
+    margin-top: 30px;
+}
+.horizontal-line-below{
+    margin-top: 70px;
+      width: 100%;
+    height: 0.1px;
+    background-color: black;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+
+}
+.footer a {
+    text-decoration: none;
+    margin: 40px 10px ;
+    color: gray;
+}
+
+
+/* Sign in style  */
+
+    .container {
+        background-color: white;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%,-50%);
+      border: 1.7px solid rgba(236, 233, 233, 0.995);
+      border-radius: 15px;
+      width: 50%;
+      height: 400px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(251, 251, 251, 0.2);
+    }
+
+    .box {
+      display: flex;
+      flex-direction: column;
+    
+    }
+
+    .box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .box button {
+      margin: 8px 0;
+      padding: 12px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px; /* spacing between icon and text */
+      background-color: white;
+      border: 1px solid black;
+      /* width: 250px; */
+    }
+    .box p {
+        text-align: center;
+                margin-top: 15px;
+
+    }
+    .box a {
+        text-decoration: none;
+    }
+    .box .dull {
+        font-weight: 100;
+        /* font-size: 10px; */
+        color: grey;
+    }
+

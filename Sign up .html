@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup Card</title>
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .container {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%,-50%);
+      border: 1.7px solid rgba(236, 233, 233, 0.995);
+      border-radius: 15px;
+      width: 60%;
+      height: 500px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(251, 251, 251, 0.2);
+    }
+
+    .box {
+      display: flex;
+      flex-direction: column;
+    
+    }
+
+    .box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .box button {
+      margin: 8px 0;
+      padding: 12px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px; /* spacing between icon and text */
+      background-color: white;
+      border: 1px solid black;
+      /* width: 250px; */
+    }
+    .box p {
+        text-align: center;
+                margin-top: 15px;
+
+    }
+    .box a {
+        text-decoration: none;
+    }
+    .box .dull {
+        font-weight: 100;
+        /* font-size: 10px; */
+        color: grey;
+    }
+
+
+
+   
+  </style>
+</head>
+<body>
+  <section>
+    <div class="container">
+      <div class="box">
+        <h2 >Create an account to start Writing</h2>
+        <button class="google"><i class="fa-brands fa-google"></i> Sign up with Google</button>
+        <button class="facebook"><i class="fa-brands fa-facebook"></i> Sign up with Facebook</button>
+        <button class="email"><i class="fa-solid fa-envelope"></i> Sign up with Email</button>
+        <p>Already have an account?<a href=""> Sign in</a></p>
+        <p class="dull">By clicking "Sign up", you accept Medium's <a href="" style="text-decoration: underline;">Terms of Service</a> and <a href="" style="text-decoration: underline;"> Privacy Policy</a>.</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
