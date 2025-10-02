@@ -90,8 +90,9 @@ nav{
 
 /* Sign in style  */
 
+
     .container {
-        background-color: white;
+      background-color: white;
       position: absolute;
       top: 50%;
       left: 50%;
@@ -104,12 +105,13 @@ nav{
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 4px 10px rgba(251, 251, 251, 0.2);
+      
     }
 
     .box {
       display: flex;
       flex-direction: column;
+
     
     }
 
@@ -131,7 +133,6 @@ nav{
       gap: 10px; /* spacing between icon and text */
       background-color: white;
       border: 1px solid black;
-      /* width: 250px; */
     }
     .box p {
         text-align: center;
@@ -143,7 +144,11 @@ nav{
     }
     .box .dull {
         font-weight: 100;
-        /* font-size: 10px; */
         color: grey;
     }
 
+.cross {
+    position: absolute;
+    top: 10px;      /* distance from top */
+    right: 10px;    /* distance from right */
+}
